@@ -1,0 +1,5 @@
+magneti
+setovi
+privjesci
+lampe
+
